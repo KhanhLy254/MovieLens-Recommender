@@ -1,0 +1,11 @@
+{
+  "positive_rating_threshold": 4.0,
+  "split_strategy": "per-user chronological leave-two-out",
+  "n_users": 6038,
+  "n_items": 3533,
+  "n_positive_interactions": 575281,
+  "n_train": 563211,
+  "n_validation": 6035,
+  "n_test": 6035,
+  "seed": 42
+}
