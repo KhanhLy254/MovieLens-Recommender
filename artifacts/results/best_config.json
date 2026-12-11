@@ -1,0 +1,19 @@
+{
+  "selected_by": "highest validation NDCG@20",
+  "best_run": "LightGCN-E64-L1",
+  "embedding_dim": 64,
+  "n_layers": 1,
+  "best_validation_ndcg@20": 0.048810211458577536,
+  "test_recall@20": 0.11217895608947805,
+  "test_ndcg@20": 0.04440149735001957,
+  "training_config": {
+    "epochs": 50,
+    "batch_size": 8192,
+    "eval_every": 5,
+    "patience": 10,
+    "lr": 0.001,
+    "reg": 0.0001,
+    "embedding_dim": 64,
+    "n_layers": 1
+  }
+}

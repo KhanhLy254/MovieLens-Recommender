@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "device": "cuda",
+  "n_users": 6038,
+  "n_items": 3533,
+  "train_interactions": 563211,
+  "validation_interactions": 6035,
+  "test_interactions": 6035,
+  "models": [
+    "BPR-MF",
+    "LightGCN"
+  ],
+  "experiments": [
+    "MF-64",
+    "LightGCN-E16-L3",
+    "LightGCN-E32-L3",
+    "LightGCN-E64-L3",
+    "LightGCN-E128-L3",
+    "LightGCN-E64-L1",
+    "LightGCN-E64-L2",
+    "LightGCN-E64-L4"
+  ]
+}

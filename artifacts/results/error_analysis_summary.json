@@ -1,0 +1,7 @@
+{
+  "n_test_users": 6035,
+  "hits_at_20": 677,
+  "misses_at_20": 5358,
+  "miss_rate_at_20": 0.887821043910522,
+  "interpretation": "Rows marked missed_relevant_item are test users whose held-out positive movie did not appear in the Top-20 recommendation list. Inspect their interaction history, item popularity, and graph degree when writing the error analysis."
+}

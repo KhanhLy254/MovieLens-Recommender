@@ -1,0 +1,9 @@
+{
+    "total_movies": 3533,
+    "recommended_unique_movies": 1115,
+    "catalog_coverage": 0.315595810925559,
+    "top_10_percent_movie_share": 0.7242502071251036,
+    "recommended_avg_train_interactions": 1310.391922120961,
+    "catalog_avg_train_interactions": 159.4143787149731,
+    "popularity_ratio": 8.22003593831327
+}
